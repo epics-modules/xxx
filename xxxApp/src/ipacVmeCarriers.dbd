@@ -1,0 +1,7 @@
+# VME carrier registrars supplied by the linked Ipac library.
+registrar(vipc310Registrar)
+registrar(vipc610Registrar)
+registrar(vipc616Registrar)
+registrar(tvme200Registrar)
+registrar(xy9660Registrar)
+registrar(Hy8002Registrar)

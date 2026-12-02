@@ -329,8 +329,7 @@ ifeq ($(OS_CLASS), vxWorks)
   endif
 
   ifdef IPAC
-    $(DBD_NAME)_DBD += tyGSOctal.dbd
-    $(DBD_NAME)_DBD += drvIpac.dbd
+    $(DBD_NAME)_DBD += tyGSOctal.dbd drvIpac.dbd ipacVmeCarriers.dbd
     $(PROD_NAME)_LIBS := TyGSOctal Ipac $($(PROD_NAME)_LIBS)
     $(DBD_NAME)_DBD += IP520.dbd
     $(PROD_NAME)_LIBS := IP520 $($(PROD_NAME)_LIBS)
