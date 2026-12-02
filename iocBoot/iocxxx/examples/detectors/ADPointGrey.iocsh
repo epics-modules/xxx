@@ -39,15 +39,15 @@ iocshLoad("$(ADCORE)/iocBoot/commonPlugins.cmd", "PREFIX=$(PREFIX), PORT=$(INSTA
 set_requestfile_path("$(ADPOINTGREY)/db")
 
 #- Records with dynamic enums need to be processed again because the enum values are not available during iocInit.  
-doAfterIocInit("dbpf('$(PREFIX)$(INSTANCE):cam1:Format7Mode.PROC', '1')")
-doAfterIocInit("dbpf('$(PREFIX)$(INSTANCE):cam1:PixelFormat.PROC', '1')")
+afterIocRunning("dbpf('$(PREFIX)$(INSTANCE):cam1:Format7Mode.PROC', '1')")
+afterIocRunning("dbpf('$(PREFIX)$(INSTANCE):cam1:PixelFormat.PROC', '1')")
 
 #- Wait for callbacks on the property limits (DRVL, DRVH) to complete
-doAfterIocInit("epicsThreadSleep(1.0)")
+afterIocRunning("epicsThreadSleep(1.0)")
 
 #- Records that depend on the state of the dynamic enum records or property limits also need to be processed again
 #- Other property records may need to be added to this list
-doAfterIocInit("dbpf('$(PREFIX)$(INSTANCE):cam1:FrameRate.PROC', '1')")
-doAfterIocInit("dbpf('$(PREFIX)$(INSTANCE):cam1:FrameRateValAbs.PROC', '1')")
-doAfterIocInit("dbpf('$(PREFIX)$(INSTANCE):cam1:AcquireTime.PROC', '1')")
+afterIocRunning("dbpf('$(PREFIX)$(INSTANCE):cam1:FrameRate.PROC', '1')")
+afterIocRunning("dbpf('$(PREFIX)$(INSTANCE):cam1:FrameRateValAbs.PROC', '1')")
+afterIocRunning("dbpf('$(PREFIX)$(INSTANCE):cam1:AcquireTime.PROC', '1')")
 

@@ -209,7 +209,7 @@ dbLoadRecords("$(AUTOSAVE)/asApp/Db/configMenu.db","P=$(PREFIX),CONFIG=$(CONFIG)
 #- Note that the request file MUST be named $(CONFIG)Menu.req.  If the macro
 #- CONFIGMENU is defined with any value, backup (".savB") and sequence files
 #- (".savN") will not be written.  We don't want these for configMenu.
-doAfterIocInit("create_manual_set('$(CONFIG)Menu.req','P=$(PREFIX),CONFIG=$(CONFIG),H=$(INSTANCE),CONFIGMENU=1')")
+afterIocRunning("create_manual_set('$(CONFIG)Menu.req','P=$(PREFIX),CONFIG=$(CONFIG),H=$(INSTANCE),CONFIGMENU=1')")
 
 #- Register included example of a custom softGlue interrupt-service routine.
 #- This is for interrupts that occur too closely spaced in time for softGlue's
