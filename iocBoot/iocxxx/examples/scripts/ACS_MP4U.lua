@@ -4,7 +4,7 @@
 -- Uses a settings file for per-axis configuration instead of
 -- large substitution files.
 --
--- Parameters (passed via luaLoadFile macros):
+-- Parameters (passed via luaRunFile macros):
 --   PREFIX         - IOC prefix (e.g., "xxx:")
 --   INSTANCE       - Controller instance name (e.g., "ACS1")
 --   MOTOR_SETTINGS - Path to settings file (e.g., "settings/ACS1")
@@ -15,7 +15,7 @@
 --   IDLE_POLL      - Idle poll period (default: POLL_PERIOD)
 --
 -- Usage:
---   luaLoadFile("scripts/ACS_MP4U.lua", "PREFIX=$(PREFIX), INSTANCE=ACS1, MOTOR_SETTINGS='settings/ACS1', IP_ADDR=10.0.0.100")
+--   luaRunFile("scripts/ACS_MP4U.lua", "PREFIX=$(PREFIX), INSTANCE=ACS1, MOTOR_SETTINGS='settings/ACS1', IP_ADDR=10.0.0.100")
 
 local db = require("db")
 local settings = require("settings")

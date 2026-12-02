@@ -5,7 +5,7 @@
 -- motor list below to match your hardware.
 --
 -- Usage (in motors.iocsh or st.cmd):
---   luaLoadFile("scripts/ACS_MP4U.lua", "PREFIX=$(PREFIX), INSTANCE=ACS1, MOTOR_SETTINGS='settings/ACS1', IP_ADDR=10.0.0.100")
+--   luaRunFile("scripts/ACS_MP4U.lua", "PREFIX=$(PREFIX), INSTANCE=ACS1, MOTOR_SETTINGS='settings/ACS1', IP_ADDR=10.0.0.100")
 --
 -- Values set at the top level (outside the motor list) serve as
 -- defaults for all motors. Individual motors can override any

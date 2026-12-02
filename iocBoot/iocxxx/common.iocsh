@@ -9,7 +9,7 @@ iocshLoad("$(AUTOSAVE)/iocsh/autosaveBuild.iocsh",     "PREFIX=$(PREFIX), BUILD_
 
 ###
 # Setup search path for .req files. Include the db folders of every module specified in RELEASE
-luaCmd("modules=require('modules'); for mod,path in pairs(modules) do set_requestfile_path(path .. '/db'); luaAddModule(path) end")
+luaRunString("modules=require('modules'); for mod,path in pairs(modules) do set_requestfile_path(path .. '/db'); luaAddModule(path) end")
 
 
 # Debug-output level
@@ -32,7 +32,7 @@ iocshLoad("$(AUTOSAVE)/iocsh/configMenu.iocsh", "PREFIX=$(PREFIX),CONFIG=scan1")
 ### Stuff for user programming ###
 
 #- Load two sets of 10 usercalcs/transforms/etc
-luash("./scripts/loadCalcs.lua", "PREFIX=$(PREFIX), NUM_SETS=2, ARRAY_SIZE=8000")
+luaRunFile("./scripts/loadCalcs.lua", "PREFIX=$(PREFIX), NUM_SETS=2, ARRAY_SIZE=8000")
 
 #- Load 20 userScripts
 dbLoadRecords("$(LUA)/db/luascripts10.db", "P=$(PREFIX), R=set1:")
