@@ -4,6 +4,9 @@ iocshLoad("$(AUTOSAVE)/iocsh/save_restore.iocsh",      "PREFIX=$(PREFIX), POSITI
 iocshLoad("$(AUTOSAVE)/iocsh/autosave_info.iocsh",     "PREFIX=$(PREFIX), SAVE_PATH=autosave")
 iocshLoad("$(AUTOSAVE)/iocsh/autosaveBuild.iocsh",     "PREFIX=$(PREFIX), BUILD_PATH=autosave")
 
+# Log hardware info on bootup
+doAfterIocInit("dbior > autosave/dbior.log")
+
 #- Note that you can restore a .sav file without also autosaving to it.
 #set_pass0_restoreFile("octupole_settings.sav")
 #set_pass1_restoreFile("octupole_settings.sav")
