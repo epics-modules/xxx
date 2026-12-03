@@ -38,7 +38,7 @@ dbLoadTemplate("$(IO_SUB=substitutions/$(INSTANCE)_IO.substitutions)", "P=$(PREF
 # Copy scripts/ACS-settings.lua to settings/<name>.lua and edit.
 # See scripts/ACS_MP4U.lua for all available parameters and defaults.
 #
-#luaLoadFile("scripts/ACS_MP4U.lua", "PREFIX=$(PREFIX), INSTANCE=$(INSTANCE), MOTOR_SETTINGS='settings/$(INSTANCE)', IP_ADDR=$(IP_ADDR)")
+#luaRunFile("scripts/ACS_MP4U.lua", "PREFIX=$(PREFIX), INSTANCE=$(INSTANCE), MOTOR_SETTINGS='settings/$(INSTANCE)', IP_ADDR=$(IP_ADDR)")
 #iocshLoad("$(MOTOR)/iocsh/ACS_Motion_AuxIO_tcp.iocsh", "INSTANCE=$(INSTANCE)_IO, IP_ADDR=$(IP_ADDR), NUM_CHAN=$(NUM_CHAN=32), POLL_PERIOD=$(IO_POLL_PERIOD=1.0)")
 #dbLoadTemplate("$(IO_SUB=substitutions/$(INSTANCE)_IO.substitutions)", "P=$(PREFIX), C=$(INSTANCE):, PORT=$(INSTANCE)_IO")
 
