@@ -166,14 +166,13 @@ ifdef MOTOR
   $(DBD_NAME)_DBD += devOriel.dbd ParkerSupport.dbd devPIJena.dbd devPIMotor.dbd PI_GCS2Support.dbd
   $(DBD_NAME)_DBD += devSPiiPlus.dbd devSmartMotorMotor.dbd devSoftMotor.dbd
   $(DBD_NAME)_DBD += devThorLabs.dbd HytecMotorDriver.dbd MicronixSupport.dbd 
-  $(DBD_NAME)_DBD += devSmarActMCSMotor.dbd devSmarActMCS2Motor.dbd devSmarActSCUMotor.dbd 
   $(DBD_NAME)_DBD += NPointMotorSupport.dbd LC400MotorSupport.dbd 
   $(DBD_NAME)_DBD += AMCISupport.dbd motorSimSupport.dbd
 
   $(PROD_NAME)_LIBS := motor $($(PROD_NAME)_LIBS)
   $(PROD_NAME)_LIBS := Acs acsTech80 Aerotech AMCI Attocube Faulhaber HytecMotor Ims KohzuMotor $($(PROD_NAME)_LIBS)
   $(PROD_NAME)_LIBS := Mclennan Micos MicroMo Micronix NewFocus Newport NPointMotor Oriel omsAsyn PI PI_GCS2Support PIJena $($(PROD_NAME)_LIBS)
-  $(PROD_NAME)_LIBS := Parker smarActMotor SmartMotor ThorLabs softMotor motorSimSupport $($(PROD_NAME)_LIBS)
+  $(PROD_NAME)_LIBS := Parker SmartMotor ThorLabs softMotor motorSimSupport $($(PROD_NAME)_LIBS)
 endif
 
 
@@ -191,6 +190,9 @@ endif
 ifdef MOTOR
   $(DBD_NAME)_DBD += phytronSupport.dbd
   $(PROD_NAME)_LIBS := phytronAxisMotor $($(PROD_NAME)_LIBS)
+
+  $(DBD_NAME)_DBD += devSmarActMCSMotor.dbd devSmarActMCS2Motor.dbd devSmarActSCUMotor.dbd
+  $(PROD_NAME)_LIBS := smarActMotor $($(PROD_NAME)_LIBS)
 endif
 
 endif
