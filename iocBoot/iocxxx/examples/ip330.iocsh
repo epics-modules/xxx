@@ -1,7 +1,7 @@
 
 # BEGIN ip330.cmd -------------------------------------------------------------
 
-iocshLoad("$(IP330)/iocsh/ip330.iocsh", "PREFIX=$(PREFIX), CARRIER=0, SLOT=2, INT_VEC=120, TYPE=D, TRIGGER=Input, RANGE=-10to10, SUB=substitutions/ip330Scan.substitutions"
+iocshLoad("$(IP330)/iocsh/ip330.iocsh", "PREFIX=$(PREFIX), PORT=Ip330_1, CARRIER=0, SLOT=2, INT_VEC=120, TYPE=D, TRIGGER=Input, RANGE=-10to10, SUB=substitutions/ip330Scan.substitutions")
 
 #- int initFastSweep(char *portName, char *inputName,
 #-                   int maxSignals, int maxPoints)
